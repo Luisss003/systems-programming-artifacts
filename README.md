@@ -4,3 +4,4 @@ This is a repo where I host my custom implementations of GNU/Linux utilities as 
 ## Index
 `kitten` : cat implementation 
 `my_tee` : tee implementation
+`my_wc` : wc implementation
